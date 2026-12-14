@@ -1,0 +1,6 @@
+{
+  "name": "Cubik",
+  "description": "Interactive 3D 2x2 and 3x3 Rubik's Cube playground with direct slice manipulation and an integrated step-by-step solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
